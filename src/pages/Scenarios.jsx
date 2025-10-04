@@ -40,7 +40,7 @@ export default function Scenarios() {
   };
 
   return (
-    <div className="p-6 space-y-8 bg-gradient-to-r from-blue-50 via-white to-pink-50 min-h-screen">
+    <div className="p-6 pb-8 space-y-8 bg-gradient-to-r from-blue-50 via-white to-pink-50 h-screen overflow-y-auto">
       {/* Scenario Cards */}
       <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
         {scenarios.map((sc, idx) => (
