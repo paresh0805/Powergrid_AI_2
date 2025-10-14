@@ -23,6 +23,7 @@ import {
   FileText,
   AlertTriangle,
   CalendarDays,
+  IndianRupee
 } from "lucide-react";
 
 const timelineData = [
@@ -83,7 +84,7 @@ const Predictions = () => {
       {/* Cards Section */}
       <div className="grid md:grid-cols-3 gap-6">
         <div className="bg-green-50 border rounded-2xl p-6 shadow flex items-center space-x-4">
-          <DollarSign className="text-green-600 w-8 h-8" />
+          <IndianRupee className="text-green-600 w-8 h-8" />
           <div>
             <h3 className="font-bold text-gray-700">Cost Prediction</h3>
             <p className="text-lg font-semibold text-green-700">+9.9%</p>
