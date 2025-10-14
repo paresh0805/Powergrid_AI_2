@@ -2,7 +2,8 @@ import {
   Bell, UserCircle, TrendingUp, TrendingDown, AlertTriangle, 
   Activity, Calendar, DollarSign, Clock, Target, Zap, 
   Filter, Download, RefreshCw, Settings, Eye, BarChart3,
-  PieChart as PieChartIcon, LineChart as LineChartIcon
+  PieChart as PieChartIcon, LineChart as LineChartIcon,
+  IndianRupee
 } from "lucide-react";
 import { useState, useEffect } from "react";
 import {
@@ -221,7 +222,7 @@ export default function Dashboard() {
               subtitle: "Total savings this quarter",
               color: "bg-gradient-to-br from-orange-50 to-orange-100", 
               textColor: "text-orange-700",
-              icon: <DollarSign className="text-orange-600" size={24} />,
+              icon: <IndianRupee className="text-orange-600" size={24} />,
               change: "+12%", 
               trend: "up",
               changeLabel: "cost reduction"
